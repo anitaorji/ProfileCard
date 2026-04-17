@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<article class="profile-card" data-testid="test-profile-card">
+  
+  <figure class="profile-avatar">
+    <img 
+      src="./Images/Anita.jpg" 
+      alt="Profile picture of Anita"
+      data-testid="test-user-avatar"
+    />
+    <figcaption class="visually-hidden">User Avatar</figcaption>
+  </figure>
+
+  <div class="profile-content">
+
+    <header>
+      <h2 data-testid="test-user-name">Anita Orji</h2>
+    </header>
+
+    <p data-testid="test-user-bio">
+      Hi! I'm Anita, a passionate software developer with a love for creating intuitive and efficient applications. I enjoy learning new technologies and sharing my knowledge with the community.<br>
+      Welcome to my profile!
+    </p>
+
+    <p>
+      <strong>Current Time (ms): </strong>
+      <span 
+        data-testid="test-user-time" 
+        id="time" 
+        aria-live="polite"
+      ></span>
+    </p>
+
+    <nav aria-label="Social links">
+      <ul class="social-links" data-testid="test-user-social-links">
+        <li>
+          <a href="https://github.com/anitaorji" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com/in/anitaorji" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <section>
+      <h3>Hobbies</h3>
+      <ul data-testid="test-user-hobbies">
+        <li>Coding</li>
+        <li>Reading</li>
+        <li>Listening to music</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Dislikes</h3>
+      <ul data-testid="test-user-dislikes">
+        <li>Slow internet</li>
+        <li>Messy code</li>
+        <li>Unnecessary bugs 😄</li>
+      </ul>
+    </section>
+
+  </div>
+</article>
+
+<script src="script.js"></script>
+</body>
+</html>
